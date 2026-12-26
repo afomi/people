@@ -13,4 +13,4 @@ offices:
   voice: 707-648-4377
 sources:
 - url: https://www.cityofvallejo.net/mayorsmessage
-- url: https://vallejosun.com/four-new-vallejo-councilmembers-take-their-seats
+- url: https://vallejoca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10185,plainText=false)

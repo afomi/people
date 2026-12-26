@@ -16,4 +16,4 @@ links:
 - url: https://www.cityofvallejo.net/our_city/city_government/mayor_city_council
 sources:
 - url: https://www.cityofvallejo.net/our_city/city_government/mayor_city_council
-- url: https://vallejosun.com/four-new-vallejo-councilmembers-take-their-seats
+- url: https://vallejoca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10185,plainText=false)
