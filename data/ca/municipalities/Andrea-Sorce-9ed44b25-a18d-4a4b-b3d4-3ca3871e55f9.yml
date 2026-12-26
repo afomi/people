@@ -1,0 +1,19 @@
+id: ocd-person/9ed44b25-a18d-4a4b-b3d4-3ca3871e55f9
+name: Andrea Sorce
+given_name: Andrea
+family_name: Sorce
+email: Andrea.Sorce@cityofvallejo.net
+roles:
+- start_date: '2025-01-07'
+  end_date: '2029-01'
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/place:vallejo/government
+offices:
+- classification: primary
+  address: 555 Santa Clara Street;Vallejo, CA 94590
+  voice: 707-648-4377
+links:
+- url: https://www.cityofvallejo.net/our_city/city_government/mayor_city_council
+sources:
+- url: https://www.cityofvallejo.net/our_city/city_government/mayor_city_council
+- url: https://vallejosun.com/four-new-vallejo-councilmembers-take-their-seats
