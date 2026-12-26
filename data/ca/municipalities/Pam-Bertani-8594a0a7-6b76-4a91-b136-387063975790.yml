@@ -1,0 +1,20 @@
+id: ocd-person/8594a0a7-6b76-4a91-b136-387063975790
+name: Pam Bertani
+given_name: Pam
+family_name: Bertani
+email: pbertani@fairfield.ca.gov
+roles:
+- start_date: '2026-12-15'
+  end_date: '2030-12'
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/place:fairfield/government
+offices:
+- classification: primary
+  address: 1000 Webster Street;Fairfield, CA 94533
+  voice: 707-428-7401
+links:
+- url: https://www.fairfield.ca.gov/government/city-council/city-councilmembers
+sources:
+- url: https://www.fairfield.ca.gov/government/city-council/city-councilmembers
+- url: https://pub-fairfield.escribemeetings.com/Meeting.aspx?Id=7be34778-a7d3-46ad-b586-ce007d5f5aaf&Agenda=Agenda&lang=English
+- url: https://www.dailyrepublic.com/news/fairfield-council-works-through-post-election-matters/article_1d58491f-6305-47bd-a5f2-04b4d4b8159c.html
