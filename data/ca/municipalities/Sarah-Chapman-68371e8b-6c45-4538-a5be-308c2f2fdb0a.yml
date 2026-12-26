@@ -1,0 +1,20 @@
+id: ocd-person/68371e8b-6c45-4538-a5be-308c2f2fdb0a
+name: Sarah Chapman
+given_name: Sarah
+family_name: Chapman
+email: Sarah.Chapman@cityofvacaville.gov
+roles:
+- start_date: '2026-12-08'
+  end_date: '2030-12'
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/place:vacaville/government
+offices:
+- classification: primary
+  address: 650 Merchant Street;Vacaville, CA 95688
+  voice: 707-454-9470
+links:
+- url: https://www.cityofvacaville.gov/government/city-council
+sources:
+- url: https://www.cityofvacaville.gov/Home/Components/StaffDirectory/StaffDirectory/2981/458
+- url: https://pub-vacaville.escribemeetings.com/Meeting.aspx?Id=6850713a-56ec-471a-b3f8-7fe353024623&Agenda=Agenda&lang=English
+- url: https://www.dailyrepublic.com/news/chapman-leads-vacaville-councils-new-elected-leadership/article_a2c73c27-7ac7-4031-825c-0a6a231f553f.html
